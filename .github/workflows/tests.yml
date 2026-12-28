@@ -260,7 +260,7 @@ jobs:
       # Action tierce : épinglée sur un commit précis (v22) plutôt que sur une étiquette,
       # car elle manipule un secret. Une étiquette peut être déplacée, pas un commit.
       - name: Envoyer le résultat par e-mail
-        uses: dawidd6/action-send-mail@67ce3558d613188179559c61d3565140cf389968 # v22
+        uses: dawidd6/action-send-mail@23dcd4cda5c371c0d0ce1dc09d65d627bf91018d # v25
         with:
           server_address: smtp.gmail.com
           server_port: 465
